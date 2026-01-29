@@ -1,0 +1,13 @@
+.navbar {
+    width: 100%;
+    height: 50px;
+    display: fixed;
+    align-items: center;
+}
+
+.arrow-btn{
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+    border: none;
+}

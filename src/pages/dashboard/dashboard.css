@@ -1,0 +1,40 @@
+.card-section {
+  margin: 20px;
+}
+
+.benefits-section {
+  margin: 15px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.benefits-cost-summary {
+  padding: 14px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.benefits-cost-summary .label {
+  font-size: 14px;
+}
+
+.benefits-cost-summary .value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.benefits-cost-summary .period {
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.dashboard-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

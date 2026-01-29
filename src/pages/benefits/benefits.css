@@ -1,0 +1,18 @@
+.benefits-page {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.page-header {
+  padding: 16px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.benefits-list {
+  padding-bottom: 24px;
+}
